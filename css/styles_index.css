@@ -107,7 +107,7 @@ main {
 }
 .main-index .container{
   /* max-width: var(--container-max); */
-  width: min(100%, 360px);
+  width: min(100%, 400px);
   margin: 0 auto;
   /* padding: 0 16px; */
   box-sizing: border-box;

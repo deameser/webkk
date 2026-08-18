@@ -176,12 +176,32 @@ body {
     z-index: 2;
 }
 
+
+.exhibit-introduce-title{
+    position: static;
+    text-align: center;
+    padding: 0px;
+    margin: auto;
+}
+.exhibit-introduce-title-text{
+    position: relative; 
+    color: #E6AC69;      
+    padding: 0px;
+    margin-top: 15px;
+ }
+.exhibit-introduce-title-text h1 {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-weight: 700;
+    font-size: 1.0rem;
+    line-height: 1.4;
+}
+
 /* 전시 소개 */
 .exhibit-introduce{ 
     position: relative; 
     width: 344px;
     /* height: 315px;  */
-    margin: 24px auto 15px;
+    margin: 0px auto 15px;
     
     padding: 0px 10px 0px; 
     box-sizing: border-box;
