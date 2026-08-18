@@ -1,0 +1,186 @@
+body {
+    margin: 0;
+    background-image: 
+      url('../Images/common/bg_bottom.png'),
+      url('../Images/common/bg_gradient_2.png'),
+      url('../Images/common/bg_base_2.png');
+    background-repeat: /*no-repeat, */no-repeat,no-repeat, no-repeat;
+    background-size: /*100% 500px,*/ min(100%, 400px) auto, min(100%, 400px) auto, min(100%, 400px) auto;
+    background-position:/* top center, */bottom center,bottom center, top center;
+    background-color: /*transparent, */transparent, transparent, transparent;
+    padding-bottom: 0px;
+}
+.container{
+    position: relative; 
+  margin-top: 60px;
+}
+.main-title-img{
+    width: 205px;
+    height: auto; 
+    margin-top: 30px;
+}
+.exhibit-list-group{
+    position: relative; 
+  margin-top: 40px;
+}
+.exhibit-list-title{
+    position: relative;
+    text-align: center;
+    width: 344px;
+    color: #ffffff;
+    padding: 0px;
+    margin: 0px auto;
+}
+.exhibit-list-title h1
+{
+  font-weight: 600;
+  font-size: 1.0rem;
+    text-align: left;
+}
+
+.exhibit-title-logo{
+    /* margin-top: 0px; */
+    max-width: 400px;
+    width: 344px;
+    height: auto;
+    overflow: hidden;     /* 밖으로 삐져나온 부분 가리기 */
+    margin: 10px auto;
+}
+
+/* 전시 소개 */
+.exhibit-introduce{ 
+    position: relative; 
+    width: 344px;
+    /* height: 315px;  */
+    margin: 24px auto 15px;
+    
+    padding: 0px 10px 0px; 
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    /*align-items: center;*/
+    /* align-items: flex-start; */
+    border-style: solid;
+    border-width: 16px;  
+    border-image-source: url('../Images/common/text_box.png');
+    border-image-slice : 28 fill;
+    border-image-repeat: stretch;
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: 100% 100%;
+    z-index: 0;
+}
+
+.exhibit-introduce-text{
+    position: static;
+    display: block;
+    text-align: left;
+    color: #ffffff;      
+    z-index: 2;
+
+    max-width: min(100%, var(--container-max, 660px));
+    /* margin: 0 auto; */
+}
+.exhibit-introduce-text h1 {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 400;
+  font-size: 0.72rem;
+  /* margin-top: 10px;
+  margin-left: 20px; */
+}
+
+
+
+
+
+
+
+
+.exhibit-list-grid{
+  display: grid;
+  grid-template-columns: 1fr;
+  margin-top: 10px;
+  gap: 10px;
+}
+
+/* 전시 리스트 */
+.exhibit-list{
+    position: relative;
+    display: grid; /*flex;*/
+
+    /* 이미지 / 작가명 / 작품명 */
+    grid-template-columns: 46px 1fr;
+    column-gap: 12px;
+    align-items: center;
+    
+    width: 343px;
+    min-height: 56px;
+    height: auto;
+    text-decoration: none;
+    color: #111;
+
+    /* 배경 이미지/색 */
+    background-image: url('../Images/common/exhibit_intro_list_bg.png');
+    /* background-size: contain; */
+    background-size: 100% 100%;
+    background-position: center; /*, center;*/
+    background-color: transparent /*, transparent*/;
+    background-repeat: no-repeat /*, no-repeat*/;
+
+    overflow: hidden;
+    isolation: isolate;
+    margin: 0 auto;
+    /* box-shadow: 0 1px 2px rgba(0,0,0,.06);
+    transition: transform .15s ease, box-shadow .15s ease; */
+}
+.exhibit-btn-icon {
+    width: 46px;
+    height: 46px;
+    margin-left: 0;
+    object-fit: contain;
+
+    transform: translateX(6px);
+}
+.exhibit-btn-text {
+    margin-left: 20px;
+}
+
+.exhibit-list-text{
+    position: relative;
+    text-align: left;
+    color: #ffffff;
+    padding: 0px;
+    margin: 0;
+}
+
+
+.exhibit-list-text {
+    /* 작품명을 왼쪽으로 */
+    transform: translateX(0px);
+}
+
+.exhibit-list-artist h1,
+.exhibit-list-text h1
+{
+    margin: 0;
+    line-height: 1.25;
+    
+    font-weight: 600;
+    font-size: 1.1em;
+    margin-left: 20px;
+}
+
+.exhibit-list-artist h1 {
+    font-weight: 400;
+    font-size: 0.68rem;
+}
+.exhibit-list-text h1 {
+    font-weight: 600;
+    font-size: 0.82rem;
+}
+
+.page-bottom{ 
+    margin-top: 40px;
+    margin-bottom: 15px;
+}
