@@ -1,12 +1,16 @@
+
 body {
     margin: 0;
     background-image: 
-      url('../Images/common/bg_bottom.png'),
       url('../Images/common/bg_gradient_1.png'),
+      url('../Images/common/bg_bottom.png'),
       url('../Images/common/bg_base.png');
     background-repeat: /*no-repeat, */no-repeat,no-repeat, no-repeat;
     background-size: /*100% 500px,*/ min(100%, 400px) auto, min(100%, 400px) auto, min(100%, 400px) auto;
-    background-position:/* top center, */bottom center,bottom center, top center;
+    background-position:/* top center, */center 695px,center 690px, top center;
+    
+    /* background-position: center 265px, top center, top center; */
+
     background-color: /*transparent, */transparent, transparent, transparent;
     padding-bottom: 0px;
 }
