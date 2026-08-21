@@ -487,3 +487,33 @@ header.nav{
 @media (max-width: 360px){
     .page-fixed-bottom-inner{ gap: 8px; }
 }
+
+/* 기본 */
+.logo-ko {
+    display: block;
+}
+
+.logo-en {
+    display: none;
+}
+
+
+/* 한국어 */
+html[lang="ko"] .logo-ko {
+    display: block;
+}
+
+html[lang="ko"] .logo-en {
+    display: none;
+}
+
+
+/* 영어 */
+html[lang="en"] .logo-ko {
+    display: none;
+}
+
+html[lang="en"] .logo-en {
+    display: block;
+}
+

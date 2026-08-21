@@ -3,14 +3,16 @@ body {
     background-color: #000;
 
     background-image: 
+      url('../Images/index/index_bg_gradient.png'),
+      url('../Images/index/index_bg_2.png'),
       url('../Images/index/index_bg.png');
       
-    background-repeat: no-repeat;
-    background-size: min(100%, 400px) auto;
-    background-position: top center;
+    background-repeat: no-repeat, no-repeat, no-repeat;
+    background-size: min(100%, 400px) auto, min(100%, 400px) 730px, min(100%, 400px) auto;
+    background-position: center 265px, top center, top center;
     
-    background-color: black;
-    padding-bottom: 140px;
+    background-color: transparent, transparent, transparent;
+    padding-bottom: 0px;
     min-height: 100vh;
 }
 
@@ -69,10 +71,11 @@ main {
     display: block;
     /* object-fit: cover;
     object-position: center; */
-    margin-top: 0;
-    margin-bottom: 10px;
-    margin-left: max(0px, calc((100vw - 400px) / 2));
-    margin-right: 0;
+    /* margin-top: 80px;
+    margin-bottom: 10px; */
+    margin: 80px auto 10px;
+    /* margin-left: max(0px, calc((100vw - 400px) / 2));
+    margin-right: 0; */
 }
 
 /* 좌상단 로고용 */
@@ -100,10 +103,38 @@ main {
   transform: translate(-50%, -50%);
 }
 
+/* 기본 */
+.logo-ko {
+    display: block;
+}
+
+.logo-en {
+    display: none;
+}
+
+
+/* 한국어 */
+html[lang="ko"] .logo-ko {
+    display: block;
+}
+
+html[lang="ko"] .logo-en {
+    display: none;
+}
+
+
+/* 영어 */
+html[lang="en"] .logo-ko {
+    display: none;
+}
+
+html[lang="en"] .logo-en {
+    display: block;
+}
 
 /* 인덱스 버튼 */
 .main-index{
-    margin-top: 50px;
+    margin-top: 80px;
 }
 .main-index .container{
   /* max-width: var(--container-max); */
@@ -163,7 +194,7 @@ main {
   max-width: 100%;
   gap: 2px;              /* 둘 사이 간격 */
   align-items: baseline; /* 윗줄 맞추기 */
-  margin-left: -20px;
+  margin-left: 0px;
 }
 .index-btn-text h1{
   margin: 0;
@@ -177,11 +208,11 @@ main {
 }
 .index-btn-text h1:first-of-type {
   font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  font-weight: 600;
-  font-size: 0.85rem;
+  font-weight: 750;
+  font-size: 0.9rem;
   color: #dadada;
   line-height: 1;
-  margin-left: 30px;
+  margin-left: 10px;
 }
 
 /* 두 번째 h1 (영문 부제) */

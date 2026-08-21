@@ -35,7 +35,7 @@ body {
 {
   font-weight: 600;
   font-size: 1.0rem;
-    text-align: left;
+    text-align: center;
 }
 
 .exhibit-title-logo{
@@ -44,23 +44,27 @@ body {
     width: 344px;
     height: auto;
     overflow: hidden;     /* 밖으로 삐져나온 부분 가리기 */
-    margin: 10px auto;
+    margin: 0px auto;
 }
 
 /* 전시 소개 */
 .exhibit-introduce{ 
     position: relative; 
-    width: 344px;
-    /* height: 315px;  */
-    margin: 24px auto 15px;
+    width: min(100%, 344px);
+    /* height: auto; */
+    margin: 20px auto;
     
-    padding: 0px 10px 0px; 
+
+    /* background-image: url('../Images/exhibit_intro_1/자산 823.png'); */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+
+    /* padding: 0px 0px 0px; 
     box-sizing: border-box;
 
     display: flex;
     flex-direction: column;
-    /*align-items: center;*/
-    /* align-items: flex-start; */
     border-style: solid;
     border-width: 16px;  
     border-image-source: url('../Images/common/text_box.png');
@@ -69,7 +73,18 @@ body {
     background-repeat: no-repeat;
     background-position: center top;
     background-size: 100% 100%;
-    z-index: 0;
+    z-index: 0; */
+}
+/* 한국어 */
+html[lang="ko"] .exhibit-introduce {
+    background-image: url('../Images/exhibit_intro_3/자산 847.png');
+    aspect-ratio: 344 / 172;
+}
+
+/* 영어 */
+html[lang="en"] .exhibit-introduce {
+    background-image: url('../Images/exhibit_intro_3/자산 788.png');
+    aspect-ratio: 344 / 165;
 }
 
 .exhibit-introduce-text{
@@ -89,12 +104,6 @@ body {
   /* margin-top: 10px;
   margin-left: 20px; */
 }
-
-
-
-
-
-
 
 
 .exhibit-list-grid{
@@ -123,7 +132,7 @@ body {
     color: #111;
 
     /* 배경 이미지/색 */
-    /* background-image: url('../Images/common/exhibit_intro_list_bg.png'); */
+    background-image: url('../Images/common/exhibit_intro_list_bg.png');
     /* background-size: contain; */
     background-size: 100% 100%;
     background-position: center; /*, center;*/
@@ -164,7 +173,7 @@ html[lang="en"] .exhibit-list-3 {
     margin-left: 0;
     object-fit: contain;
 
-    transform: translateX(6px);
+    transform: translateX(26px);
 }
 .exhibit-btn-text {
     margin-left: 20px;

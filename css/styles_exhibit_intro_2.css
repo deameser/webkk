@@ -18,8 +18,8 @@ body {
 }
 
 .main-title-img{
-    width: 205px;
-    height: auto; 
+    width: auto;
+    height: 49px; 
     margin-top: 30px;
 }
 .exhibit-title{ 
@@ -199,17 +199,21 @@ body {
 /* 전시 소개 */
 .exhibit-introduce{ 
     position: relative; 
-    width: 344px;
-    /* height: 315px;  */
-    margin: 0px auto 15px;
+    width: min(100%, 344px);
+    /* height: auto; */
+    margin: 20px auto;
     
-    padding: 0px 10px 0px; 
+
+    /* background-image: url('../Images/exhibit_intro_1/자산 823.png'); */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+
+    /* padding: 0px 0px 0px; 
     box-sizing: border-box;
 
     display: flex;
     flex-direction: column;
-    /*align-items: center;*/
-    /* align-items: flex-start; */
     border-style: solid;
     border-width: 16px;  
     border-image-source: url('../Images/common/text_box.png');
@@ -218,7 +222,18 @@ body {
     background-repeat: no-repeat;
     background-position: center top;
     background-size: 100% 100%;
-    z-index: 0;
+    z-index: 0; */
+}
+/* 한국어 */
+html[lang="ko"] .exhibit-introduce {
+    background-image: url('../Images/exhibit_intro_2/자산 844.png');
+    aspect-ratio: 344 / 401;
+}
+
+/* 영어 */
+html[lang="en"] .exhibit-introduce {
+    background-image: url('../Images/exhibit_intro_2/자산 785.png');
+    aspect-ratio: 344 / 420;
 }
 .exhibit-introduce-name-text{
     position: static;

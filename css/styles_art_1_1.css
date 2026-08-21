@@ -95,6 +95,31 @@ body {
     transition: transform .15s ease, box-shadow .15s ease;
     margin: -10px auto;    
 }
+
+
+/* 전시 소개 */
+.art-explain-text-bg{ 
+    position: relative; 
+    width: min(100%, 344px);
+    margin: 10px auto;
+    
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+/* 한국어 */
+html[lang="ko"] .art-explain-text-bg {
+    background-image: url('../Images/art_1_1/자산 853.png');
+    aspect-ratio: 344 / 221;
+}
+
+/* 영어 */
+html[lang="en"] .art-explain-text-bg {
+    background-image: url('../Images/art_1_1/자산 793.png');
+    aspect-ratio: 344 / 225;
+}
+
+
 /* 텍스트 */
 .art-link-btn-text{
     position: relative;
@@ -105,48 +130,6 @@ body {
   /* line-height: 1.2; */
   margin-top: 0px;
 }
-/* .artist-name{
-    position: relative;
-    text-align: center;
-    color: #0000ff;      
-    z-index: 2;
-
-    width: 100%;
-    max-width: min(100%, var(--container-max, 660px));
-    margin-top: 60px;
-} */
-
-/* 작가명, 제목 */
-/* .artist-introduce{ 
-    position: relative; 
-    padding: 0px;
-    margin-top: 50px;
-}
-.artist-introduce-text{
-    position: relative;
-    inset: 0;
-    display: grid;
-    place-items: center;
-    text-align: center;
-    color: #000000;   
-    z-index: 2;       
-    margin: 0 auto;
-}
-.artist-introduce-text h1{
-    margin: 0 auto;
-    color: #fff;
-}
-.artise_name {
-    font-size: 1.0rem;
-}
-.art_title {
-    font-size: 1.5rem;
-} */
- /* .art-name{
-    position: relative; 
-    padding: 0px;
-    margin-top: 50px;
- } */
 .art-name-text-image{
     position: relative; 
     display: flex;
@@ -154,26 +137,6 @@ body {
     margin: 30px auto;
 }
 /* 작품 설명 */
-
-/* .art-explain{ 
-    position: relative; 
-    padding: 30px;
-} */
-
-/* .art-explain-text-bg{
-    position: relative; 
-    width: 345px;
-    height: 100px; 
-    margin: 5px auto;
-    display: flex;
-    flex-direction: column;
-    background-image: url('../Images/art_1_1/art_1_1_explain_bg.png');
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: 345px 100px;
-    z-index: 0;
-} */
-
 .art-explain-text-image {
     display: flex;
     margin: 25px auto;
@@ -183,26 +146,6 @@ body {
 .art-explain{
     margin-top: -20px;
 }
-/* .art-explain-img{
-    display: block;
-    width: min(100%, var(--container-max, 660px));
-    height: 500px;
-    margin: 0 auto;
-}
-.art-explain-text{
-    position: static;
-    display: block;
-    text-align: left;
-    color: #fff;          
-    z-index: 2;     
-    
-    max-width: min(100%, var(--container-max, 660px));
-    margin: 0 auto;  
-}
-.art-explain-text h1{
-    font-size: 1.0rem;
-    font-weight: 300;
-} */
 .page-bottom{ 
     margin-top: 70px;
     margin-bottom: 15px;
