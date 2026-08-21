@@ -189,7 +189,7 @@ const translations = {
 
         "exhibit_list_1" : "Portrait — “The First Guidepost He Set”",
         "exhibit_list_2" : "Rhythm — “A Guidepost to Peace”",
-        "exhibit_list_3" : "Resonance — “A Guidepost Remembered Across the World”",
+        "exhibit_list_3" : "Expansion — “A Guidepost Remembered Across the World”",
 
 
         "exhibit_artist_name_1" : "",
@@ -198,7 +198,7 @@ const translations = {
 
         "art_list_1" : "Portrait — “The First Guidepost He Set”",
         "art_list_2" : "Rhythm — “A Guidepost to Peace”",
-        "art_list_3" : "Resonance — “A Guidepost \nRemembered Across the World”",
+        "art_list_3" : "Expansion — “A Guidepost \nRemembered Across the World”",
 
         "artist_name_1" : "",
         "artist_name_2" : "",
