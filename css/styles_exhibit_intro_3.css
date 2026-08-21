@@ -105,7 +105,9 @@ body {
 }
 
 /* 전시 리스트 */
-.exhibit-list{
+.exhibit-list-1,
+.exhibit-list-2,
+.exhibit-list-3{
     position: relative;
     display: grid; /*flex;*/
 
@@ -121,7 +123,7 @@ body {
     color: #111;
 
     /* 배경 이미지/색 */
-    background-image: url('../Images/common/exhibit_intro_list_bg.png');
+    /* background-image: url('../Images/common/exhibit_intro_list_bg.png'); */
     /* background-size: contain; */
     background-size: 100% 100%;
     background-position: center; /*, center;*/
@@ -134,6 +136,28 @@ body {
     /* box-shadow: 0 1px 2px rgba(0,0,0,.06);
     transition: transform .15s ease, box-shadow .15s ease; */
 }
+/* 한국어 */
+html[lang="ko"] .exhibit-list-1 {
+    background-image: url('../Images/exhibit_intro_3/exhibit_intro_3_list_1_kor.png');
+}
+html[lang="ko"] .exhibit-list-2 {
+    background-image: url('../Images/exhibit_intro_3/exhibit_intro_3_list_2_kor.png');
+}
+html[lang="ko"] .exhibit-list-3 {
+    background-image: url('../Images/exhibit_intro_3/exhibit_intro_3_list_3_kor.png');
+}
+
+/* 영어 */
+html[lang="en"] .exhibit-list-1 {
+    background-image: url('../Images/exhibit_intro_3/exhibit_intro_3_list_1_eng.png');
+}
+html[lang="en"] .exhibit-list-2 {
+    background-image: url('../Images/exhibit_intro_3/exhibit_intro_3_list_2_eng.png');
+}
+html[lang="en"] .exhibit-list-3 {
+    background-image: url('../Images/exhibit_intro_3/exhibit_intro_3_list_3_eng.png');
+}
+
 .exhibit-btn-icon {
     width: 46px;
     height: 46px;

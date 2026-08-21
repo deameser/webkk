@@ -100,6 +100,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 function setLanguage(lang)
 {
+    document.documentElement.lang = lang;
     const current = translations[lang];
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
