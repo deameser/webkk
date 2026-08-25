@@ -1,12 +1,12 @@
 const translations = {
     ko: {
-        "index_button_introduce" : "김구 탄생 150주년, 유네스코 기념해 지정의 의미",
-        "index_button_schedule" : "김구 탄생 150주년 유네스코 기념해 문화주간 소개",
-        "index_button_exhibit" : "나의 소원: 평화의 이정표",
+        "index_button_introduce" : "김구 탄생 150주년 유네스코 기념해 문화주간 소개",
+        "index_button_schedule" : "김구 탄생 150주년, 유네스코 기념해 지정의 의미",
+        "index_button_exhibit" : "미디어 게이트 <나의 소원: 평화의 이정표>",
         "index_button_exhibit_sub" : "",
-        "index_button_art_1" : "문화 연못, 나의 소원",
+        "index_button_art_1" : "미디어리버 <문화 연못, 나의 소원>",
         "index_button_art_1_sub" : "",
-        "index_button_art_2" : "나의 소원 챌린지",
+        "index_button_art_2" : "미디어월 <나의 소원 챌린지>",
         "index_button_art_2_sub" : "",
         "index_button_directions" : "오시는 길",
         
@@ -58,10 +58,10 @@ const translations = {
 
         "link_button_text" : "영상 보러가기",
 
-        "exhibit_name_0" : "나의 소원 : 평화의 이정표\n게이트형 미디어아트월",
-        "exhibit_name_1" : "나의 소원 : 평화의 이정표",
-        "exhibit_name_2" : "문화 연못, 나의 소원\n테이블형 미디어아트",
-        "exhibit_name_3" : "나의 소원 챌린지",
+        "exhibit_name_0" : "미디어 게이트\n<나의 소원: 평화의 이정표>",
+        "exhibit_name_1" : "미디어 게이트\n<나의 소원: 평화의 이정표>",
+        "exhibit_name_2" : "미디어리버\n<문화 연못, 나의 소원>",
+        "exhibit_name_3" : "미디어월\n<나의 소원 챌린지>",
 
         "exhibit_list_1" : "초상편 「그가 놓은 첫 이정표」",
         "exhibit_list_2" : "리듬편 「평화의 이정표」",
@@ -126,12 +126,12 @@ const translations = {
     },
     en : {
         "index_button_introduce" : "Introduction to the Cultural Week Commemorating\nthe 150th Anniversary of the Birth of Kim Koo",
-        "index_button_schedule" : "The Significance of UNESCO’s Commemoration\nof the 150th Anniversary of Kim Koo’s Birth",
-        "index_button_exhibit" : "My Wish: A Guidepost to Peace",
+        "index_button_schedule" : "The Significance of UNESCO’s Designation\nof the 150th Anniversary of Kim Koo’s Birth",
+        "index_button_exhibit" : "Media Gate <My Wish: A Guidepost to Peace>",
         "index_button_exhibit_sub" : "",
-        "index_button_art_1" : "The Pond of Culture: My Wish",
+        "index_button_art_1" : "Media River <The Pond of Culture: My Wish>",
         "index_button_art_1_sub" : "",
-        "index_button_art_2" : "My Wish Challenge",
+        "index_button_art_2" : "Media Wall <My Wish: A Guidepost to Peace>",
         "index_button_art_2_sub" : "",
         // "index_button_directions" : "Location",
         
@@ -167,7 +167,7 @@ const translations = {
         // "exhibit_explain_name_3" : "Hangang Nature",
         // "exhibit_explain_3" : "'Hangang Nature' represents Seoul's vision of 'Charm', presenting a media-art nature archive of the living ecology of Nodeul Island and the Hangang River.\n\nThrough an omnibus animation featuring the \"Maengkkongi\" the boreal digging frog, as its main character, the work follows a journey in search of a new home, conveying the island's ecology, seasonal changes, and the diverse landscapes of Seoul and the Hangang River.",
         
-        "exhibit_2_intro_title" : "The Significance of UNESCO’s Commemoration\nof the 150th Anniversary of Kim Koo’s Birth",        
+        "exhibit_2_intro_title" : "The Significance of UNESCO’s Designation\nof the 150th Anniversary of Kim Koo’s Birth",        
         "exhibit_2_introduce_name" : "",
         "exhibit_2_introduce" : "❶ At its 43rd General Conference in 2025, UNESCO officially designated the 150th anniversary of Kim Koo’s birth in 2026 as an anniversary with which UNESCO is associated. In My Wish, Kim Koo wrote of his hope for Korea to become not the most powerful or prosperous nation, but the most beautiful one, declaring, “What I desire above all is the power of a rich culture.” He believed that culture could bring happiness to ourselves, share that happiness with others, and ultimately lead humanity toward genuine world peace. This vision closely resonates with UNESCO’s commitment to building peace through culture and education.\n❷ This recognition goes beyond commemorating the birth of a single individual. It offers an opportunity for the international community today to reflect together on Kim Koo’s enduring vision of culture and peace. Since its founding, UNESCO has affirmed that lasting peace cannot be secured through political and economic agreements alone, but must be built upon the intellectual and moral solidarity of humankind. Kim Koo’s dream of a more beautiful nation and a peaceful world through the power of culture—one that enriches the human spirit—deeply echoes this founding principle of UNESCO.\n❸ Today, as we mark the 150th anniversary of his birth, Kim Koo’s wish is no longer simply a message from another era. It stands before us once again. He envisioned a Korea that would not seek to surpass other nations through power, but would find happiness through the strength of its culture, share that happiness with others, and contribute to peace in the world. His My Wish now becomes an orientation point for our time, asking us what kind of culture we wish to create together and what kind of peace we hope to pass on to future generations.",
         // "exhibit_2_introduce_sub" : "",
@@ -182,10 +182,10 @@ const translations = {
 
         "link_button_text" : "Watch Video",
 
-        "exhibit_name_0" : "My Wish: A Guidepost to Peace\nGate-Type Media Art Wallx    ",
-        "exhibit_name_1" : "My Wish: A Guidepost to Peace",
-        "exhibit_name_2" : "The Pond of Culture: My Wish\nTable-Style Interactive Media Installation",
-        "exhibit_name_3" : "My Wish Challenge",
+        "exhibit_name_0" : "Media Gate\n<My Wish: A Guidepost to Peace>",
+        "exhibit_name_1" : "Media Gate\n<My Wish: A Guidepost to Peace>",
+        "exhibit_name_2" : "Media River\n<The Pond of Culture: My Wish>",
+        "exhibit_name_3" : "Media Wall\n<My Wish: A Guidepost to Peace>",
 
         "exhibit_list_1" : "Portrait — “The First Guidepost He Set”",
         "exhibit_list_2" : "Rhythm — “A Guidepost to Peace”",

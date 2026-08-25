@@ -57,7 +57,7 @@ body {
     height: auto;
     display: block;
     
-    text-align: left; color: #ffffff; padding: 0px;
+    text-align: center; color: #ffffff; padding: 0px;
 }
 .exhibit-title-sub-text{
     position: relative; 
@@ -79,7 +79,7 @@ body {
 }
 
 .exhibit-title-text h1 {
-    font-size: 0.9rem;
+    font-size: 1.0rem;
     font-weight: 600;
 }
 
